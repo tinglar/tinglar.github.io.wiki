@@ -17,7 +17,7 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 | ------------- | ------------- | ------------- |
 | [Mark Sparling](http://marksparling.com/free-music-2/) |  | CC-BY |
 | [Maximalism](http://maximalismmusic.com/) |  | CC-BY 3.0 |
-| ------------- | ------------- | ------------- |
+| [Mattesar](https://mattesar.com/) |  | CC-BY 3.0 |
 | ------------- | ------------- | ------------- |
 
 ## Sound Effects
@@ -26,8 +26,20 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 | Content Cell | Content Cell | Content Cell |
 | Content Cell | Content Cell | Content Cell |
 
+## Useful Resources
+| Asset | Description | License |
+| ------------- | ------------- | ------------- |
+| [Daedalus](http://www.astrolog.org/labyrnth/daedalus.htm) | generates a variety of maze diagrams and maze code | GPLv3 |
+| Content Cell | Content Cell | Content Cell |
+
 ## Articles
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
 | Content Cell | Content Cell | Content Cell |
 | Content Cell | Content Cell | Content Cell |
+
+## Resource Collections
+| Asset | Description |
+| ------------- | ------------- |
+| https://game-development.zeef.com/ | Content Cell |
+| Content Cell | Content Cell |
