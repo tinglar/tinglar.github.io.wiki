@@ -9,23 +9,25 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 ## Sprites
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
 
 ## Music
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| [Mark Sparling](http://marksparling.com/free-music-2/) |  | CC-BY |
+| [Maximalism](http://maximalismmusic.com/) |  | CC-BY 3.0 |
+| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 
 ## Sound Effects
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
 
 ## Articles
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
