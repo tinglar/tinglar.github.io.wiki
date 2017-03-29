@@ -42,4 +42,4 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 | Asset | Description |
 | ------------- | ------------- |
 | https://game-development.zeef.com/ | Content Cell |
-| Content Cell | Content Cell |
+| https://github.com/ellisonleao/magictools | Content Cell |
