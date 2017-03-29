@@ -9,7 +9,7 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 ## Sprites
 | Asset | Description | License |
 | ------------- | ------------- | ------------- |
-| Content Cell | Content Cell | Content Cell |
+| [Ansimuz](https://www.patreon.com/ansimuz/posts?public=true) | Parallax-scrolling backgrounds and full game packs | CC0 |
 | Content Cell | Content Cell | Content Cell |
 
 ## Music
