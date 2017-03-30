@@ -18,6 +18,9 @@ Currently, the purpose of this page is my keeping a place where I can gather gam
 | [Mark Sparling](http://marksparling.com/free-music-2/) |  | CC-BY |
 | [Maximalism](http://maximalismmusic.com/) |  | CC-BY 3.0 |
 | [Mattesar](https://mattesar.com/) |  | CC-BY 3.0 |
+| [Trackmanbeatz](http://www.trackmanbeatz.com/tablet/royalty-free.html) |  | CC-BY 4.0 |
+| [Alex Heflin](https://www.youtube.com/playlist?list=PLhfnnwoipYQ9IdgFrF9mZ0W7ziYFjId4u) | Original Chiptunes | CC-BY 4.0 |
+| ------------- | ------------- | ------------- |
 | ------------- | ------------- | ------------- |
 
 ## Sound Effects
